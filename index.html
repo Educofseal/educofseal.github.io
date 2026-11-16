@@ -4,13 +4,13 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Eduardo Alves — toda coisa aqui começou como pergunta</title>
-<meta name="description" content="Eduardo Alves, desenvolvedor. Python, web e dados. Três projetos, três perguntas que vieram antes do código. Nenhum deles nasceu de tutorial." />
+<meta name="description" content="Eduardo Alves, desenvolvedor. Python, web e dados. Quatro projetos, quatro perguntas que vieram antes do código. Nenhum deles nasceu de tutorial." />
 <meta name="theme-color" content="#070A1F" />
 <meta name="color-scheme" content="dark" />
 
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Eduardo Alves — toda coisa aqui começou como pergunta" />
-<meta property="og:description" content="Desenvolvedor. Python, web e dados. Três projetos, três perguntas que vieram antes do código." />
+<meta property="og:description" content="Desenvolvedor. Python, web e dados. Quatro projetos, quatro perguntas que vieram antes do código." />
 <meta property="og:url" content="https://educofseal.github.io/" />
 <meta property="og:image" content="https://educofseal.github.io/assets/banner-linkedin.png" />
 <meta property="og:image:width" content="1584" />
@@ -557,7 +557,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
 
       <div class="band e-rise" data-a="0.79" data-b="1" data-pos="settle">
         <div class="band-in">
-          <h2 data-split="word" data-seed="31">Três perguntas. Três coisas que funcionam.</h2>
+          <h2 data-split="word" data-seed="31">Quatro perguntas. Quatro coisas que funcionam.</h2>
           <p class="sub">Nenhuma delas nasceu de tutorial.</p>
           <div class="cta-row">
             <a class="btn primary" href="#projetos">Ver o que eu construí</a>
@@ -600,7 +600,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
     <div class="wrap obs">
       <span class="kick rv">// <b>projetos</b></span>
       <h2 class="title rv">Cada um começou por uma pergunta</h2>
-      <p class="lede rv">A tecnologia veio depois, pra responder. Abaixo estão as três, com o que foi difícil em cada uma.</p>
+      <p class="lede rv">A tecnologia veio depois, pra responder. Abaixo estão as quatro, com o que foi difícil em cada uma.</p>
     </div>
 
     <div class="wrap projects">
@@ -630,6 +630,37 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
             <figure class="phone">
               <img src="assets/proj-leaselens-celular.webp" width="780" height="1688" loading="lazy" decoding="async"
                    alt="A mesma página no celular, com o texto e os botões empilhados numa coluna." />
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj obs">
+        <div class="rv">
+          <p class="proj-name">sqlzinho <span class="st">no ar</span></p>
+          <h3 class="proj-q">Como um banco de dados responde a um SELECT<span class="qm">?</span></h3>
+          <dl>
+            <div><dt>o que eu fiz</dt><dd>Um banco SQL do zero em Python puro, sem nenhuma dependência: tokenizer, parser por descida recursiva, árvore B+ para os índices, planejador e executor. Cada consulta devolve o plano com o que o banco leu, em que ordem e quanto custou. A demo roda o próprio sqlzinho no navegador, via Pyodide, com 10.000 alunos de exemplo.</dd></div>
+            <div><dt>o que foi difícil</dt><dd>Responder igual ao SQLite em cada detalhe: comparar com NULL dá NULL, 7 / 2 dá 3, 1 / 0 dá NULL. Pra isso, 300 testes comparam as respostas com o SQLite, com e sem índice, incluindo consultas geradas aleatoriamente com semente fixa.</dd></div>
+            <div><dt>o que ficou</dt><dd>Como um índice muda o custo de verdade: a mesma consulta lê 10.000 linhas sem índice e 23 com ele. E o hábito de usar uma implementação conhecida como gabarito em vez de confiar no próprio olho.</dd></div>
+          </dl>
+          <div class="stack"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">árvore B+</span><span class="chip">pytest</span><span class="chip">Pyodide</span></div>
+          <div class="proj-links">
+            <a class="btn" href="https://educofseal.github.io/sqlzinho/" target="_blank" rel="noopener">Abrir a demo</a>
+            <a class="btn" href="https://github.com/Educofseal/sqlzinho" target="_blank" rel="noopener">Ver o código</a>
+          </div>
+          <p class="media-note">A demo carrega o Python no navegador: na primeira vez, leva alguns segundos pra abrir.</p>
+        </div>
+        <div class="proj-media rv">
+          <div class="duo">
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>educofseal.github.io/sqlzinho</span></div>
+              <img src="assets/proj-sqlzinho.webp" width="1440" height="1000" loading="lazy" decoding="async"
+                   alt="Demo do sqlzinho: o experimento &quot;O que um índice muda&quot;. Sem índice, 10.000 linhas lidas; com índice, 23 linhas lidas e a mesma resposta, lendo 435 vezes menos linhas." />
+            </figure>
+            <figure class="phone">
+              <img src="assets/proj-sqlzinho-celular.webp" width="780" height="1688" loading="lazy" decoding="async"
+                   alt="O mesmo experimento no celular, com os três passos e as duas barras empilhados numa coluna." />
             </figure>
           </div>
         </div>
@@ -726,7 +757,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
         <div class="step"><span class="when">então</span><h3>Automação</h3><p>Tirar o trabalho repetitivo do caminho e ver as peças se encaixarem.</p></div>
         <div class="step"><span class="when">o foco</span><h3>Python</h3><p>A linguagem onde passei a testar quase toda ideia nova.</p></div>
         <div class="step"><span class="when">em seguida</span><h3>Análise de dados</h3><p>Do dado cru ao número que alguém usa pra decidir.</p></div>
-        <div class="step"><span class="when">mais fundo</span><h3>Algoritmos</h3><p>Como as coisas decidem. Daí saiu o Player2.</p></div>
+        <div class="step"><span class="when">mais fundo</span><h3>Algoritmos</h3><p>Como as coisas decidem. Daí saíram o Player2 e o sqlzinho.</p></div>
         <div class="step last"><span class="when">é aqui que estou</span><h3>Engenharia de software</h3><p>Não larguei nenhuma das anteriores, elas viraram o jeito que eu penso.</p></div>
       </div>
     </div>
@@ -785,7 +816,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
       <h2 class="title rv">As três que sempre vêm</h2>
       <div class="faq rv">
         <div class="qa"><h3>Quanto disso é tutorial?</h3><p>Nenhum deles começou em tutorial, e os três algoritmos do Player2 estão escritos à mão, sem biblioteca. Onde eu usei documentação e exemplo, foi pra entender uma API, não pra copiar um projeto. O código está aberto pra conferir.</p></div>
-        <div class="qa"><h3>Você é estudante. Dá pra confiar em código de estudante?</h3><p>Não dá pra confiar em promessa. Dá pra conferir código. Dois projetos estão no ar agora e você pode usar os dois antes de responder este site.</p></div>
+        <div class="qa"><h3>Você é estudante. Dá pra confiar em código de estudante?</h3><p>Não dá pra confiar em promessa. Dá pra conferir código. Os quatro projetos estão no ar agora, e você pode usar cada um antes de responder este site.</p></div>
         <div class="qa"><h3>Está atrás do quê?</h3><p>Estágio ou júnior, e trabalho pontual. O que eu procuro é lugar com gente que leva código a sério, onde dá pra construir, errar e entender.</p></div>
       </div>
     </div>
