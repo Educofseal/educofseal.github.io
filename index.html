@@ -1025,7 +1025,8 @@ function buildField(){
   var r = stage.getBoundingClientRect();
   CW = Math.max(1, Math.round(r.width));
   CH = Math.max(1, Math.round(r.height));
-  DPR = Math.min(1.75, window.devicePixelRatio || 1);
+  // celular: menos pixels e metade dos quadros; o feixe é difuso e a diferença não aparece
+  DPR = Math.min(CW < 760 ? 1.25 : 1.75, window.devicePixelRatio || 1);
   cv.width = Math.round(CW * DPR);
   cv.height = Math.round(CH * DPR);
   cx.setTransform(DPR, 0, 0, DPR, 0, 0);
@@ -1120,6 +1121,7 @@ function drawField(t, p){
    ============================================================ */
 var target = 0, shown = 0, lastShown = 0, vel = 0;
 var rafId = null, lastFrame = 0, heroOnScreen = true;
+var lastDraw = 0;
 var scrubOn = false;
 var K_BASE = 0.22, K_GAIN = 10, K_MAX = 0.85;
 
@@ -1154,7 +1156,7 @@ function frame(now){
     loadK = clamp((now - loadStart) / 900, 0, 1);
   }
 
-  drawField(clock, shown);
+  if (CW >= 760 || now - lastDraw >= 32) { drawField(clock, shown); lastDraw = now; }
   updateCaptions(shown);
   rafId = (scrubOn && heroOnScreen) ? requestAnimationFrame(frame) : null;
 }
