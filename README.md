@@ -4,7 +4,7 @@
 
 No ar em [educofseal.github.io](https://educofseal.github.io/)
 
-Desenvolvedor. Python, web e dados. Quatro projetos, quatro perguntas que vieram antes do código. Nenhuma delas nasceu de tutorial.
+Desenvolvedor. Python, web e dados. Cinco projetos, cinco perguntas que vieram antes do código. Nenhuma delas nasceu de tutorial.
 
 ## Os projetos
 
@@ -12,10 +12,11 @@ Desenvolvedor. Python, web e dados. Quatro projetos, quatro perguntas que vieram
 |---|---|---|
 | [Lease Lens](https://educofseal.github.io/lease-lens/) | Dá pra transformar uma pasta de contratos em PDF em respostas operacionais? | Python, pdfplumber, SQLite, FastAPI, React, TypeScript |
 | [sqlzinho](https://educofseal.github.io/sqlzinho/) | Como um banco de dados responde a um `SELECT`? | Python puro, árvore B+, pytest, Pyodide |
+| [Qualidade de Testes](https://educofseal.github.io/qualidade-de-testes/) | Quanto um indicador de qualidade mente quando ninguém valida o dado? | Python, pandas, SQL, SQLite, Power BI |
 | [Player2](https://educofseal.github.io/Player2/) | E se uma recomendação não fosse caixa-preta? | Python, Flet, grafos escritos à mão |
 | [Pokédex](https://educofseal.github.io/Pokedex/) | Como carregar 151 Pokémon de uma API sem a página congelar? | JavaScript, Node.js, PokéAPI, GitHub Actions |
 
-As imagens dos projetos são capturas das aplicações rodando, feitas em 21/10/2026 (a do sqlzinho, em 16/11/2026).
+As imagens dos projetos são capturas das aplicações rodando, feitas em 21/10/2026 (as do sqlzinho e do Qualidade de Testes, em 16/11/2026).
 
 ## Como este site é feito
 

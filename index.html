@@ -4,13 +4,13 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Eduardo Alves — toda coisa aqui começou como pergunta</title>
-<meta name="description" content="Eduardo Alves, desenvolvedor. Python, web e dados. Quatro projetos, quatro perguntas que vieram antes do código. Nenhum deles nasceu de tutorial." />
+<meta name="description" content="Eduardo Alves, desenvolvedor. Python, web e dados. Cinco projetos, cinco perguntas que vieram antes do código. Nenhum deles nasceu de tutorial." />
 <meta name="theme-color" content="#070A1F" />
 <meta name="color-scheme" content="dark" />
 
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Eduardo Alves — toda coisa aqui começou como pergunta" />
-<meta property="og:description" content="Desenvolvedor. Python, web e dados. Quatro projetos, quatro perguntas que vieram antes do código." />
+<meta property="og:description" content="Desenvolvedor. Python, web e dados. Cinco projetos, cinco perguntas que vieram antes do código." />
 <meta property="og:url" content="https://educofseal.github.io/" />
 <meta property="og:image" content="https://educofseal.github.io/assets/og.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -573,7 +573,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
 
       <div class="band e-rise" data-a="0.79" data-b="1" data-pos="settle">
         <div class="band-in">
-          <h2 data-split="word" data-seed="31">Quatro perguntas. Quatro coisas que funcionam.</h2>
+          <h2 data-split="word" data-seed="31">Cinco perguntas. Cinco coisas que funcionam.</h2>
           <p class="sub">Nenhuma delas nasceu de tutorial.</p>
           <div class="cta-row">
             <a class="btn primary" href="#projetos">Ver o que eu construí</a>
@@ -616,7 +616,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
     <div class="wrap obs">
       <span class="kick rv">// <b>projetos</b></span>
       <h2 class="title rv">Cada um começou por uma pergunta</h2>
-      <p class="lede rv">A tecnologia veio depois, pra responder. Abaixo estão as quatro, com o que foi difícil em cada uma.</p>
+      <p class="lede rv">A tecnologia veio depois, pra responder. Abaixo estão as cinco, com o que foi difícil em cada uma.</p>
     </div>
 
     <div class="wrap projects">
@@ -677,6 +677,36 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
             <figure class="phone">
               <img src="assets/proj-sqlzinho-celular.webp" width="780" height="1688" loading="lazy" decoding="async"
                    alt="O mesmo experimento no celular, com os três passos e as duas barras empilhados numa coluna." />
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj obs">
+        <div class="rv">
+          <p class="proj-name">Qualidade de Testes <span class="st">no ar</span></p>
+          <h3 class="proj-q">Quanto um indicador de qualidade mente quando ninguém valida o dado<span class="qm">?</span></h3>
+          <dl>
+            <div><dt>o que eu fiz</dt><dd>Um pipeline que pega um export bruto de execuções de testes, valida cada linha com dez regras, carrega num modelo estrela em SQLite e calcula os indicadores de cada squad em SQL. O painel mostra o número antes e depois de validar, e as mesmas tabelas saem prontas para o Power BI.</dd></div>
+            <div><dt>o que foi difícil</dt><dd>Decidir o que corrigir e o que jogar fora. A regra que ficou: só se corrige o que tem uma leitura possível. Falha maior que execução não tem, então a linha sai, com o motivo registrado. Sem isso, um squad parecia o pior do ano com 9,9% de falha. Validado, era 5,2%.</dd></div>
+            <div><dt>o que ficou</dt><dd>Validação como parte do pipeline, não como extra, e uma decisão de people analytics: medir quanto da carga de testes depende de uma pessoa só, e nunca ranquear pessoas por falha, que é do código testado.</dd></div>
+          </dl>
+          <div class="stack"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">SQL</span><span class="chip">SQLite</span><span class="chip">Power BI</span></div>
+          <div class="proj-links">
+            <a class="btn" href="https://educofseal.github.io/qualidade-de-testes/" target="_blank" rel="noopener">Abrir o painel</a>
+            <a class="btn" href="https://github.com/Educofseal/qualidade-de-testes" target="_blank" rel="noopener">Ver o código</a>
+          </div>
+        </div>
+        <div class="proj-media rv">
+          <div class="duo">
+            <figure class="shot">
+              <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>educofseal.github.io/qualidade-de-testes</span></div>
+              <img src="assets/proj-qualidade.webp" width="1440" height="1000" loading="lazy" decoding="async"
+                   alt="Painel Qualidade de Testes: a pergunta &quot;Quanto um indicador de qualidade mente quando ninguém valida o dado?&quot; e a taxa de falha, 7,5% sem validar e 6,1% validada." />
+            </figure>
+            <figure class="phone">
+              <img src="assets/proj-qualidade-celular.webp" width="780" height="1688" loading="lazy" decoding="async"
+                   alt="No celular, o gráfico do mesmo squad antes e depois de validar: a Busca cai de 9,9% para 5,2%." />
             </figure>
           </div>
         </div>
@@ -772,7 +802,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
         <div class="step"><span class="when">curiosidade</span><h3>Linux</h3><p>Vontade de entender o que roda por baixo.</p></div>
         <div class="step"><span class="when">então</span><h3>Automação</h3><p>Tirar o trabalho repetitivo do caminho e ver as peças se encaixarem.</p></div>
         <div class="step"><span class="when">o foco</span><h3>Python</h3><p>A linguagem onde passei a testar quase toda ideia nova.</p></div>
-        <div class="step"><span class="when">em seguida</span><h3>Análise de dados</h3><p>Do dado cru ao número que alguém usa pra decidir.</p></div>
+        <div class="step"><span class="when">em seguida</span><h3>Análise de dados</h3><p>Do dado cru ao número que alguém usa pra decidir. Daí saiu o Qualidade de Testes.</p></div>
         <div class="step"><span class="when">mais fundo</span><h3>Algoritmos</h3><p>Como as coisas decidem. Daí saíram o Player2 e o sqlzinho.</p></div>
         <div class="step last"><span class="when">é aqui que estou</span><h3>Engenharia de software</h3><p>Não larguei nenhuma das anteriores, elas viraram o jeito que eu penso.</p></div>
       </div>
@@ -832,7 +862,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
       <h2 class="title rv">As três que sempre vêm</h2>
       <div class="faq rv">
         <div class="qa"><h3>Quanto disso é tutorial?</h3><p>Nenhum deles começou em tutorial, e os três algoritmos do Player2 estão escritos à mão, sem biblioteca. Onde eu usei documentação e exemplo, foi pra entender uma API, não pra copiar um projeto. O código está aberto pra conferir.</p></div>
-        <div class="qa"><h3>Você é estudante. Dá pra confiar em código de estudante?</h3><p>Não dá pra confiar em promessa. Dá pra conferir código. Os quatro projetos estão no ar agora, e você pode usar cada um antes de responder este site.</p></div>
+        <div class="qa"><h3>Você é estudante. Dá pra confiar em código de estudante?</h3><p>Não dá pra confiar em promessa. Dá pra conferir código. Os cinco projetos estão no ar agora, e você pode usar cada um antes de responder este site.</p></div>
         <div class="qa"><h3>Está atrás do quê?</h3><p>Estágio ou júnior, e trabalho pontual. O que eu procuro é lugar com gente que leva código a sério, onde dá pra construir, errar e entender.</p></div>
       </div>
     </div>
